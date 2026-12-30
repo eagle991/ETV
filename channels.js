@@ -76,7 +76,6 @@ window.ETV_CHANNELS = [
 
 /* Explicit official public embed sources, no raw streaming manifests. */
 const ETV_EMBEDS = {
-  'nasa-iss': {src:'https://www.youtube-nocookie.com/embed/ROboUHfPUrU?autoplay=0', provider:'NASA через YouTube', documentation:'https://eol.jsc.nasa.gov/ESRS/HDEV/', terms:'https://www.nasa.gov/nasa-brand-center/images-and-media/', credit:'Источник: NASA / International Space Station. ETV не связан с NASA.', note:'Внешняя камера: сигнал зависит от связи со станцией.'},
   'dail-live': {src:'https://media.heanet.ie/player/oirtv.php?channel=dail', provider:'Oireachtas / HEAnet', documentation:'https://oireachtas.heanet.ie/players/', terms:'https://prelive.oireachtas.ie/en/oireachtas-tv/parliament-in-session/cr1-live/', credit:'Oireachtas webcasting is provided by the Houses of the Oireachtas Service, in association with HEAnet, Ireland’s National Educational and Research Network.', note:'Эфир доступен по расписанию открытых заседаний.'},
   'seanad-live': {src:'https://media.heanet.ie/player/oirtv.php?channel=seanad', provider:'Oireachtas / HEAnet', documentation:'https://oireachtas.heanet.ie/players/', terms:'https://prelive.oireachtas.ie/en/oireachtas-tv/parliament-in-session/cr1-live/', credit:'Oireachtas webcasting is provided by the Houses of the Oireachtas Service, in association with HEAnet, Ireland’s National Educational and Research Network.', note:'Эфир доступен по расписанию открытых заседаний.'}
 };
@@ -91,3 +90,5 @@ const ETV_AGE={ 'pbs-kids':{value:'kids',label:'Детские передачи;
 window.ETV_CHANNELS.forEach(c=>{c.kind=ETV_PORTALS.has(c.id)?'portal':ETV_WEB_ONLY.has(c.id)?'web':'tv';c.fee=ETV_FREE_CONFIRMED[c.id]?'free':'unknown';c.feeSource=ETV_FREE_CONFIRMED[c.id]||null;c.russiaAvailability=/геоограничения|ограничения/.test(c.availability)?'possible-region':'unknown';c.age=ETV_AGE[c.id]||{value:'unknown',label:'Возрастная маркировка не подтверждена',source:null};});
 
 window.ETV_CHANNELS.forEach(c=>{c.broadcaster=c.name;if(c.id==='nasa-iss')c.broadcaster='NASA / International Space Station';if(['dail-live','seanad-live'].includes(c.id))c.broadcaster='Houses of the Oireachtas Service / HEAnet';if(c.id==='espn-plus'){c.broadcaster='ESPN';c.kind='web';c.fee='paid';c.feeSource='https://support.espn.com/hc/en-us/articles/40477426411284-How-do-I-watch-ESPN-content-in-the-ESPN-App'}if(c.id==='matchpremier'){c.fee='paid';c.feeSource='https://matchpremier.ru/faq';c.russiaAvailability='official-russia'}});
+
+window.ETV_CHANNELS.forEach(c=>{if(c.id==='nasa-iss')c.availability='Ранее опубликованный встроенный проигрыватель недоступен по сообщению провайдера; актуальный эфир ищите на официальном сайте NASA.';});
