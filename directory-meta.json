@@ -1,0 +1,19 @@
+{
+  "source": "https://iptv-org.github.io/api/channels.json",
+  "source_docs": "https://github.com/iptv-org/api",
+  "source_database": "https://github.com/iptv-org/database",
+  "license": "CC0-1.0 (metadata database)",
+  "license_reference": "https://github.com/iptv-org/database/blob/master/LICENSE",
+  "retrieved": "2026-12-30",
+  "source_count": 32392,
+  "included": 23718,
+  "countries": 229,
+  "fields": [
+    "name",
+    "country",
+    "categories",
+    "website_hostname_reported_unverified"
+  ],
+  "notes": "Community-supplied metadata only; not verified free, active, legitimate, or available for online viewing. Website host is text only. No stream URLs, files, logos, media, or hyperlinks. Excludes explicitly closed, replaced, adult-marker true or unknown, and malformed/non-HTTP site URLs. Not a child safety guarantee.",
+  "sha256_gzip": "9ed29edba6cffe6ff134f9efea0ef75149e3207a7ee25dc936a50b3001b646c8"
+}
