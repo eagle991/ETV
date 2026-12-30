@@ -1,0 +1,26 @@
+/* Official public viewing pages only. No raw stream URLs. */
+window.ETV_CHANNELS = [
+['euronews','Euronews','FR','', 'en','Новости','Международные новости и события Европы.','https://www.euronews.com/live','Открытая страница',0],
+['euronews-fr','Euronews Français','FR','','fr','Новости','Франкоязычная редакция Euronews.','https://fr.euronews.com/live','Открытая страница',0],
+['aljazeera','Al Jazeera English','QA','','en','Новости','Международная новостная редакция.','https://www.aljazeera.com/video/live','Открытая страница',1],
+['cbs','CBS News 24/7','US','','en','Новости','Национальные новости США.','https://www.cbsnews.com/live/','Бесплатный эфир на сайте',2],
+['cbs-ny','CBS New York','US','Нью-Йорк','en','Региональные','Страница прямого эфира региональной редакции.','https://www.cbsnews.com/newyork/video/live-cbsnews/','Источник определяет местный эфир',3],
+['cbs-la','CBS Los Angeles','US','Лос-Анджелес','en','Региональные','Страница прямого эфира региональной редакции.','https://www.cbsnews.com/losangeles/video/live-cbsnews/','Источник определяет местный эфир',2],
+['cbs-chicago','CBS Chicago','US','Чикаго','en','Региональные','Страница прямого эфира региональной редакции.','https://www.cbsnews.com/chicago/video/live-cbsnews/','Источник определяет местный эфир',3],
+['nasa','NASA Live','US','','en','Наука','Трансляции запусков, миссий и научных событий.','https://www.nasa.gov/live/','По расписанию',4],
+['un','UN Web TV','ZZ','','multi','Общество','Официальные трансляции заседаний и событий ООН.','https://webtv.un.org/en','По расписанию',4],
+['cna','CNA','SG','','en','Новости','Азиатские и международные новости.','https://www.channelnewsasia.com/watch','Открытая страница',1],
+['cgtn','CGTN','CN','','en','Новости','Международные новости и документальные программы.','https://www.cgtn.com/tv','Открытая страница',2],
+['arirang','Arirang TV','KR','','en','Культура','Культура, общество и новости Южной Кореи.','https://www.arirang.com/live','Открытая страница',3],
+['taiwanplus','TaiwanPlus TV','TW','','en','Культура','Новости и программы о жизни Тайваня.','https://www.taiwanplus.com/taiwanplustv','Открытая страница',0],
+['tvp','TVP World','PL','','en','Новости','Англоязычные новости Польши и мира.','https://tvpworld.com/51656539/tvp-world-live','Открытая страница',2],
+['rai','RaiPlay • Dirette','IT','','it','Общие','Официальная витрина телеканалов Rai.','https://www.raiplay.it/dirette/','Возможны вход и геоограничения',1],
+['rai2','Rai 2','IT','','it','Общие','Официальная страница второго канала Rai.','https://www.raiplay.it/dirette/rai2','Возможны вход и геоограничения',3],
+['rai3','Rai 3','IT','','it','Общие','Официальная страница третьего канала Rai.','https://www.raiplay.it/dirette/rai3','Возможны вход и геоограничения',2],
+['srf','SRF 1','CH','','de','Общие','Швейцарское общественное телевидение.','https://www.srf.ch/play/tv/live/srf-1?tvLiveId=c4927fcf-e1a0-0001-7edd-1ef01d441651','Возможны геоограничения',0],
+['srf-info','SRF info','CH','','de','Новости','Швейцарские информационные программы.','https://www.srf.ch/play/tv/live/srf-info?tvLiveId=c49c1d73-2f70-0001-138a-15e0c4ccd3d0','Возможны геоограничения',1],
+['rtve','RTVE Play • Directos','ES','','es','Общие','Официальный раздел прямых эфиров RTVE.','https://www.rtve.es/play/videos/directo/','Возможны вход и геоограничения',2],
+['brasil','TV Brasil','BR','','pt','Культура','Общественное телевидение Бразилии.','https://tvbrasil.ebc.com.br/webtv/','Открытая страница',3],
+['abc-au','ABC News','AU','','en','Новости','Австралийские новости.','https://iview.abc.net.au/show/abc-news-24','Возможны вход и геоограничения',4],
+['parliament','Parliamentlive.tv','GB','','en','Общество','Официальные эфиры британского парламента.','https://www.parliamentlive.tv/Guide','По расписанию',1]
+].map(([id,name,country,region,language,category,description,url,availability,palette])=>({id,name,country,region,language,category,description,url,availability,palette,verified:'2026-12-30',mode:'official-link',sourceType:'broadcaster-page'}));
