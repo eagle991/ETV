@@ -9,10 +9,11 @@
   <link rel="icon" href="assets/icon-192.png">
   <link rel="apple-touch-icon" href="assets/icon-192.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="style.css?v=efir2">
+  <link rel="stylesheet" href="style.css?v=efir3">
   <script defer src="countries.js"></script>
-  <script defer src="channels.js?v=efir2"></script>
-  <script defer src="app.js?v=efir2"></script>
+  <script defer src="channels.js?v=efir3"></script>
+  <script defer src="official-meta.js?v=efir3"></script>
+  <script defer src="app.js?v=efir3"></script>
   <title>ETV — ТВ онлайн</title>
 </head>
 <body>
@@ -39,14 +40,14 @@
       <select id="section-picker" class="section-picker" aria-label="Разделы каталога">
         <option value="home">Главная</option>
         <option value="channels">Все каналы</option>
-        <option value="main">Проверенные страницы · 72</option>
+        <option value="main">Проверенные страницы · 79</option>
         <option value="world">Мировой справочник · 23 718</option>
         <option value="favorites">Избранное</option>
         <option value="frequent">Часто смотрю</option>
         <option value="views">Просмотры</option>
         <optgroup id="section-genres" label="Жанры"></optgroup>
       </select>
-      <div class="header-actions">
+      <div class="header-actions"><button class="install-button" id="my-country" type="button" aria-haspopup="dialog"><span data-icon="globe"></span><span id="my-country-label">Моя страна</span></button>
         <button class="install-button tv-download-link" id="tv-install" type="button"><span data-icon="screen"></span>Установка на ТВ</button>
         <button id="install" class="install-button" type="button" aria-label="Установить приложение «ETV»" aria-haspopup="dialog">
           <span data-icon="download"></span>Установить
@@ -78,6 +79,7 @@
     </form>
   </dialog>
 
+  <dialog id="my-country-dialog" class="install-guide" aria-labelledby="my-country-title"><form method="dialog"><h2 id="my-country-title">Моя страна</h2><p>Выберите страну каталога. Местоположение не запрашиваем; выбор сохраняется только в браузере.</p><input id="my-country-query" class="country-query" type="search" placeholder="Найти страну" aria-label="Найти страну"><div id="my-country-options" class="country-options"></div><div class="country-actions"><button id="my-country-clear" class="more" type="button">Все страны</button><button class="more" value="cancel">Закрыть</button></div></form></dialog>
   <dialog id="country-guide" class="install-guide" aria-labelledby="country-title">
     <form method="dialog">
       <h2 id="country-title">Страны каналов</h2>
@@ -149,7 +151,7 @@
           <button class="icon-button current-favorite" id="share-current" type="button" data-icon="share" aria-label="Поделиться каналом" title="Ссылка и код для сайта"></button>
           <button class="icon-button current-favorite" id="favorite-current" type="button" data-icon="heart" aria-label="В избранное" disabled></button>
         </div>
-        <div class="source-details"><p id="current-status" role="status">Просмотр не подтверждён</p><p id="current-programme">Сейчас: расписание не подтверждено</p><p id="current-description"></p><p id="current-credit"></p><div class="source-actions"><a class="source" id="source" target="_blank" rel="noopener noreferrer" hidden>Открыть официальный сайт ↗</a><button class="more" id="stop-player" type="button" hidden>Закрыть плеер</button><a class="source" id="schedule-link" target="_blank" rel="noopener noreferrer" hidden>Расписание у вещателя ↗</a></div></div>
+        <div class="source-details"><p id="current-status" role="status">Просмотр не подтверждён</p><p id="current-programme">Эфир: не проверен</p><p id="current-description"></p><p id="current-credit"></p><div class="source-actions"><a class="source" id="source" target="_blank" rel="noopener noreferrer" hidden>Открыть официальный сайт ↗</a><button class="more" id="stop-player" type="button" hidden>Закрыть плеер</button><a class="source" id="schedule-link" target="_blank" rel="noopener noreferrer" hidden>Расписание у вещателя ↗</a></div></div>
       </div>
 
       <aside class="on-air">
@@ -167,7 +169,7 @@
         <div><h2 id="library-title">Телеканалы из Эфира</h2><p id="library-subtitle">8 012 исходных названий · метаданные, не проверены эфиры</p></div>
         <a id="browse" class="browse" href="#channels">Все каналы <span data-icon="arrow"></span></a>
       </div>
-      <div class="source-tabs" aria-label="Каталог"><button class="category" data-view="channels">Эфир · 8 012</button><button class="category" data-view="main">Проверенные · 72</button><button class="category" data-view="world">Мировой справочник · 23 718</button><label class="category embed-filter"><input type="checkbox" id="only-embedded"> Только внутри ETV · <span id="embed-count">2</span></label></div>
+      <div class="source-tabs" aria-label="Каталог"><button class="category" data-view="channels">Эфир · 8 012</button><button class="category" data-view="main">Проверенные · 79</button><button class="category" data-view="world">Мировой справочник · 23 718</button><label class="category embed-filter"><input type="checkbox" id="only-embedded"> Только внутри ETV · <span id="embed-count">2</span></label></div>
       <div class="filters" role="group" aria-label="Категории телеканалов и страны">
         <div id="categories" class="categories"></div>
         <button id="country-filter" class="country-filter" aria-haspopup="dialog" type="button" disabled><span data-icon="globe"></span><span id="country-filter-label">Все страны</span></button>
