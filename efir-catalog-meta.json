@@ -1,0 +1,14 @@
+{
+  "source": "User-provided Efir-complete.zip, source/public/catalog.json; metadata only",
+  "source_count": 8012,
+  "included": 8012,
+  "countries": 193,
+  "fields": [
+    "name",
+    "country",
+    "categories",
+    "website_hostname_reported_unverified"
+  ],
+  "sha256_gzip": "abbb7f8b8fc39bb7920a4132d618abd7774f50b6ddc07aa0dc930eb52a26761a",
+  "notes": "No source video URLs, logos, direct links, archive code, or media. Records may not be active, free, licensed for embedding, or available online."
+}
