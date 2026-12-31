@@ -27,7 +27,7 @@ window.ETV_CHANNELS = [
 ["tvspb","Телеканал Санкт-Петербург","RU","Санкт-Петербург","ru","Региональные","Городское телевидение Санкт-Петербурга.","https://tvspb.ru/live/","Открытая страница",1],
 ["tv360","360°","RU","Московская область","ru","Региональные","Новости и специальные эфиры Подмосковья.","https://360.ru/streams/","По расписанию источника",2],
 ["fifth","Пятый канал","RU","","ru","Общие","Официальный раздел прямого эфира телеканала.","https://www.5-tv.ru/live/","Бесплатный эфир на сайте; возможны ограничения",3],
-["mir24","МИР 24 / МИР","RU","","ru","Новости","Официальный раздел онлайн-вещания МИР и МИР 24.","https://spb.mir24.tv/live","Открытая страница",4],
+["mir24","МИР 24 / МИР","RU","","ru","Новости","Официальный раздел онлайн-вещания МИР и МИР 24.","https://mir24.tv/live","Открытая страница",4],
 ["qazaqstan","Qazaqstan","KZ","","kk","Общие","Национальное телевидение Казахстана.","https://qazaqstan.tv/ru/live?hl=ru_RU","Открытая страница",2],
 ["utrk","УТРК","KG","","ky","Общие","Официальный раздел онлайн-ТВ Кыргызстана.","https://utrk.kg/live/tv","Открытая страница",1],
 ["uzbekistan","O‘zbekiston","UZ","","uz","Общие","Национальный канал Узбекистана.","https://mtrk.uz/uz/live/ozbekiston","Открытая страница",3],
@@ -79,7 +79,21 @@ window.ETV_CHANNELS = [
 ["tnt", "ТНТ", "RU", "", "ru", "Развлечения", "Официальная страница прямого эфира.", "https://tnt-online.ru/live", "География и сигнал не проверены", 0],
 ["muztv", "МУЗ-ТВ", "RU", "", "ru", "Музыка", "Официальная страница вещателя.", "https://muz-tv.ru/online/", "География и сигнал не проверены", 2],
 ["spas", "СПАС", "RU", "", "ru", "Религия", "Официальный раздел эфира.", "https://spastv.ru/efir/", "География и сигнал не проверены", 4],
-['otr','ОТР','RU','','ru','Общие','Общественное телевидение России.','https://otr-online.ru/online','Вещатель публикует круглосуточную страницу эфира. Встраивание не подтверждено.',2]
+['otr','ОТР','RU','','ru','Общие','Общественное телевидение России.','https://otr-online.ru/online','Вещатель публикует круглосуточную страницу эфира. Встраивание не подтверждено.',2],
+["first-ru","Первый канал","RU","","ru","Общие","Официальный эфир телеканала на RUTUBE.","https://rutube.ru/live/video/c58f502c7bb34a8fcdd976b221fca292/","Внешняя страница; воспроизведение и география не проверены.",0],
+["rossiya1","Россия 1","RU","","ru","Общие","Официальный эфир телеканала на RUTUBE.","https://rutube.ru/live/video/2742a3c42be661ea732705f80adb7bdd/","Внешняя страница; воспроизведение и география не проверены.",1],
+["rossiya24","Россия 24","RU","","ru","Новости","Официальный эфир телеканала на RUTUBE.","https://rutube.ru/live/video/ad6ba2e9e587406b29978b861b7b7dd1/","Внешняя страница; воспроизведение и география не проверены.",2],
+["rossiya-k","Россия Культура","RU","","ru","Культура","Официальный эфир телеканала на RUTUBE.","https://rutube.ru/live/video/d0c0d69362edfbe706cb82d973439bb5/","Внешняя страница; воспроизведение и география не проверены.",3],
+["ntv-ru","НТВ","RU","","ru","Общие","Официальный эфир телеканала на RUTUBE.","https://rutube.ru/live/video/c37cd74192c6bc3d6cd6077c0c4fd686/tvprogramm/","Внешняя страница; воспроизведение и география не проверены.",4],
+["rentv","РЕН ТВ","RU","","ru","Развлечения","Официальный эфир телеканала на RUTUBE.","https://rutube.ru/feeds/rentv/efir/","Внешняя страница; воспроизведение и география не проверены.",0],
+["zvezda","Звезда","RU","","ru","Общие","Официальный эфир телеканала на RUTUBE.","https://rutube.ru/feeds/zvezda/live/","Внешняя страница; воспроизведение и география не проверены.",1],
+["tvc","ТВ Центр","RU","","ru","Общие","Официальный эфир телеканала на RUTUBE.","https://rutube.ru/live/video/7015ad3690d4ef70d75a6e26d0e58565/","Внешняя страница; воспроизведение и география не проверены.",2],
+["surgut86","86","RU","Сургут","ru","Региональные","Официальная страница просмотра вещателя.","https://sitv.ru/efir/86/","Внешняя страница; воспроизведение и география не проверены.",3],
+["bash24","Башкортостан 24","RU","Уфа","ru","Региональные","Официальная страница просмотра вещателя.","https://gtrkrb.ru/online/b24","Внешняя страница; воспроизведение и география не проверены.",4],
+["belgorod24","Белгород 24","RU","Белгород","ru","Региональные","Официальная страница просмотра вещателя.","https://www.belnovosti.ru/telekanal-belgorod-24/","Внешняя страница; воспроизведение и география не проверены.",0],
+["don24","Дон 24","RU","Ростовская область","ru","Региональные","Официальная страница просмотра вещателя.","https://don24.tv/tv/live","Внешняя страница; воспроизведение и география не проверены.",1],
+["grozny","Грозный","RU","Чеченская Республика","ru","Региональные","На официальном сайте вещателя есть переход «Смотреть эфир» и телепрограмма.","https://www.grozny.tv/","Внешняя страница; воспроизведение и география не проверены.",2],
+["nika","Ника ТВ","RU","Калужская область","ru","Региональные","Официальная страница просмотра вещателя.","https://nikatv.ru/tv/online","Внешняя страница; воспроизведение и география не проверены.",3]
 ].map(([id,name,country,region,language,category,description,url,availability,palette])=>({id,name,country,region,language,category,description,url,availability,palette,verified:'2026-12-30',mode:'official-link',sourceType:'broadcaster-page',captionLanguages:id==='thai-pbs-en'?['en']:[]}));
 
 /* Explicit official public embed sources, no raw streaming manifests. */
@@ -102,3 +116,8 @@ window.ETV_CHANNELS.forEach(c=>{c.broadcaster=c.name;if(c.id==='nasa-iss')c.broa
 window.ETV_CHANNELS.forEach(c=>{if(c.id==='nasa-iss')c.availability='Ранее опубликованный встроенный проигрыватель недоступен по сообщению провайдера; актуальный эфир ищите на официальном сайте NASA.';});
 
 window.ETV_CHANNELS.forEach(c=>{if(c.id==='otr'){c.verified='2026-12-31';c.broadcaster='АНО «Общественное телевидение России»';c.age={value:'unknown',label:'Сайт вещателя 16+; маркировка передачи может отличаться',source:'https://otr-online.ru/o-telekanale/kak-i-gde-smotret/'};}});
+
+// Reviewed 2026-12-31: external links only, no playback/rights claim.
+const ETV_RUTUBE_IDS=new Set(["first-ru","rossiya1","rossiya24","rossiya-k","ntv-ru","rentv","zvezda","tvc"]);
+const ETV_NEW_IDS=new Set(["first-ru","rossiya1","rossiya24","rossiya-k","ntv-ru","rentv","zvezda","tvc","surgut86","bash24","belgorod24","don24","grozny","nika","mir24","friday"]);
+window.ETV_CHANNELS.forEach(c=>{if(ETV_NEW_IDS.has(c.id))c.verified='2026-12-31';if(ETV_RUTUBE_IDS.has(c.id)){c.sourceType='official-platform';c.broadcaster=c.name+' / RUTUBE';c.fee='free';c.feeSource='https://rutube.ru/feeds/watch_tv/federal/';}if(c.id==='grozny')c.availability='Выберите «Смотреть эфир» на официальной странице; сигнал не проверен.';if(c.id==='mir24')c.availability='Выберите МИР или МИР 24 на странице вещателя; сигнал не проверен.'});
