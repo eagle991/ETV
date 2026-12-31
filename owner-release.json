@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "release": "efir8",
-  "releaseId": "6b1934e125eddb6d5da5bb78478f988dc4bba5d5354e8cf5e1e0c46528a2b46b",
-  "baseCommit": "60e8390fd53a3421da98b2404b23ef637dcfd82e",
-  "generatedAt": "2026-12-31T15:54:39.267Z",
+  "release": "efir9",
+  "releaseId": "a353ed76584c9a783ca19469f27d77339bee75dcf8c20c47ace16f4c38a5b057",
+  "baseCommit": "9e98b6a97a5fd6327ecc636fa89ba3acd8566a8a",
+  "generatedAt": "2026-12-31T17:09:21.008Z",
   "files": {
-    "README.md": "9ac9a6d91a4e0ccfcb9d03de16c3af86f1d14e81f0ca8b16964164b7aa27be25",
-    "app.js": "10c5486e9d01291cc887d37a88516806abe3a991f39f176d5bd5b10d7f1008ed",
+    "README.md": "1f76c5ce36d6a365f13d2ac2b904a8b4a74436b4466624a8c406f3dc7cca7067",
+    "app.js": "609ca2e420df75fab7a576a2ab7bc4ab64ca8ade49f7871147467176ab8fc478",
     "assets/channel-icons/matchtv.png": "ab641b7d4643a3d1f160893ac0d08ee87e4624e723de0aaa410ed48c327a29b4",
     "assets/icon-192.png": "b66f3024d7dfae9ccddfe20e4bbc8304eea732f55f1a90992eb0957f07fb2a9a",
     "assets/icon-512.png": "fb17c9b732495943e28905c80747efe101cf1e47de0a81229fc83677bae05c35",
@@ -29,12 +29,12 @@
     "fonts.css": "f36ad82189735ac68c33a5e3ca754895ea9511a075b013b50e33377104a0898f",
     "guide-status.json": "50d707c02f1c79a554e329e962deeb59b9a027c87dd486f730ad918c9d9d1050",
     "guide.js": "ca366b716f4db6d687d9de3ab4fa3328f045a94d368812e1e584e49dd31df291",
-    "index.html": "d00c9ce8c274921c49b6e26c666740252e151211445e944e07c8d584dcaab7b3",
+    "index.html": "5163d02a2f686e23c8ec9af1c2574f4d95f5cad854ab630a7f24355b359aaca1",
     "manifest.webmanifest": "4b164a7efea4344bf2c22760674979be785073cbe82d02e32770c63e6c073aa0",
     "official-meta.js": "13f26b25934ec894167b8c41c4b2a48e2f6eeb8ba1e042c514953043b179a80c",
     "prefs.js": "759ca0302c0f127077b58a20ebf1e2f3423b8c679565d8b7005065f61cca6a02",
-    "style.css": "95eedb3e77d0ae305bd6a39d558eb5e919b223458a382816c6bfa2fed5029ccb",
-    "sw.js": "855411952f58880091fb0b448cadebdd47086ffa4f64aa5b0ada418f04cd49c0"
+    "style.css": "26407f2029c980e671077c032c2491bfde2d09a1394f6fcfef9f66ac48279d7e",
+    "sw.js": "e8e1f28dfc545e0d39c66a4c30a469785fc02846ef7611401a1768b75a14aba0"
   },
   "publication": "Reviewed release; official source metadata only; no playback assertion."
 }
