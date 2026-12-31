@@ -9,14 +9,15 @@
   <link rel="icon" href="assets/icon-192.png">
   <link rel="apple-touch-icon" href="assets/icon-192.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="style.css?v=efir6">
+  <link rel="stylesheet" href="style.css?v=efir7">
   <script defer src="countries.js"></script>
-  <script defer src="channels.js?v=efir6"></script>
-  <script defer src="official-meta.js?v=efir6"></script>
-  <script defer src="curation-data.js?v=efir6"></script>
-  <script defer src="curation.js?v=efir6"></script>
-  <script defer src="guide.js?v=efir6"></script>
-  <script defer src="app.js?v=efir6"></script>
+  <script defer src="channels.js?v=efir7"></script>
+  <script defer src="official-meta.js?v=efir7"></script>
+  <script defer src="curation-data.js?v=efir7"></script>
+  <script defer src="curation.js?v=efir7"></script>
+  <script defer src="guide.js?v=efir7"></script>
+  <script defer src="prefs.js?v=efir7"></script>
+  <script defer src="app.js?v=efir7"></script>
   <title>ETV — ТВ онлайн</title>
 </head>
 <body>
@@ -33,12 +34,12 @@
         <a href="#world" data-view="world"><span data-icon="globe"></span>Мировой справочник</a>
         <a href="#favorites" data-view="favorites"><span data-icon="heart"></span>Избранное</a>
         <a href="#frequent" data-view="frequent"><span data-icon="history"></span>Часто смотрю</a>
-        <a href="#views" data-view="views"><span data-icon="bars"></span>Просмотры</a>
+        <a id="views-nav" href="#views" data-view="views"><span data-icon="bars"></span>Просмотры</a>
       </nav>
       <form class="search" role="search">
         <span data-icon="search"></span>
         <input id="search" type="search" placeholder="Название канала" aria-label="Поиск по названию канала" autocomplete="off">
-        <kbd aria-hidden="true">/</kbd>
+        <kbd id="search-keyboard-hint" aria-hidden="true">/</kbd>
       </form>
       <select id="section-picker" class="section-picker" aria-label="Разделы каталога">
         <option value="home">Главная</option>
@@ -47,7 +48,7 @@
         <option value="world">Мировой справочник · 23 718</option>
         <option value="favorites">Избранное</option>
         <option value="frequent">Часто смотрю</option>
-        <option value="views">Просмотры</option>
+        <option id="views-option" value="views">Просмотры</option>
         <optgroup id="section-genres" label="Жанры"></optgroup>
       </select>
       <div class="header-actions"><button class="install-button" id="my-country" type="button" aria-haspopup="dialog"><span data-icon="globe"></span><span id="my-country-label">Моя страна</span></button>
