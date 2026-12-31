@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; media-src 'none'; frame-src https://media.heanet.ie/player/oirtv.php https://www.oireachtas.ie/themes/oireachtas/hourly/live.php; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="theme-color" content="#100e16">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; media-src 'none'; frame-src https://media.heanet.ie/player/oirtv.php https://www.oireachtas.ie/themes/oireachtas/hourly/live.php https://audiovisual.ec.europa.eu/corporateplayer/index.html; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="theme-color" content="#100e16">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="description" content="Открытые телеканалы со всего мира в одном плеере.">
   <link rel="icon" href="assets/icon-192.png">
   <link rel="apple-touch-icon" href="assets/icon-192.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="style.css?v=efir7">
+  <link rel="stylesheet" href="style.css?v=efir8">
   <script defer src="countries.js"></script>
-  <script defer src="channels.js?v=efir7"></script>
-  <script defer src="official-meta.js?v=efir7"></script>
-  <script defer src="curation-data.js?v=efir7"></script>
-  <script defer src="curation.js?v=efir7"></script>
-  <script defer src="guide.js?v=efir7"></script>
-  <script defer src="prefs.js?v=efir7"></script>
-  <script defer src="app.js?v=efir7"></script>
+  <script defer src="channels.js?v=efir8"></script>
+  <script defer src="official-meta.js?v=efir8"></script>
+  <script defer src="curation-data.js?v=efir8"></script>
+  <script defer src="curation.js?v=efir8"></script>
+  <script defer src="guide.js?v=efir8"></script>
+  <script defer src="prefs.js?v=efir8"></script>
+  <script defer src="app.js?v=efir8"></script>
   <title>ETV — ТВ онлайн</title>
 </head>
 <body>
@@ -44,7 +44,7 @@
       <select id="section-picker" class="section-picker" aria-label="Разделы каталога">
         <option value="home">Главная</option>
         <option value="channels">Все каналы</option>
-        <option value="main">Проверенные страницы · 94</option>
+        <option value="main">Проверенные страницы · 96</option>
         <option value="world">Мировой справочник · 23 718</option>
         <option value="favorites">Избранное</option>
         <option value="frequent">Часто смотрю</option>
@@ -114,8 +114,8 @@
 
   <dialog id="external-dialog" class="install-guide" aria-labelledby="external-title" aria-describedby="external-description">
     <h2 id="external-title">Переход на другую платформу</h2>
-    <p id="external-description">Трансляция откроется на сторонней платформе, которая не связана с «Эфиром».</p>
-    <p id="external-host" class="external-host"></p>
+    <p id="external-description">Откроется официальная страница просмотра на другой платформе. ETV не гарантирует, что трансляция сейчас доступна или бесплатна.</p>
+    <p id="external-host" class="external-host"></p><p id="external-fee" class="external-host"></p>
     <div class="external-actions">
       <button id="external-cancel" class="install-button" type="button" autofocus>Остаться</button>
       <a id="external-continue" class="install-button" target="_blank" rel="noopener noreferrer">Перейти на сайт</a>
@@ -138,7 +138,7 @@
         <div class="player" id="player" aria-label="Область просмотра">
           <div id="player-mount"></div>
           <div class="player-overlay" id="player-overlay" hidden>
-            <div class="player-center"><button class="play-button" id="play" type="button" aria-label="Открыть официальный плеер" data-icon="play" disabled></button></div>
+            <div class="player-center"><p id="player-mode" class="player-mode" aria-live="polite">Выберите канал</p><p id="player-provider" class="player-provider"></p><button class="watch-action" id="play" type="button" aria-label="Смотреть внутри ETV" hidden disabled>▶ Смотреть внутри ETV</button><button type="button" class="watch-action" id="player-external" hidden>Смотреть у вещателя ↗</button><p id="player-hint" class="player-hint"></p></div>
           </div>
         </div>
         <div class="now-playing">
@@ -155,7 +155,7 @@
           <button class="icon-button current-favorite" id="share-current" type="button" data-icon="share" aria-label="Поделиться каналом" title="Ссылка и код для сайта"></button>
           <button class="icon-button current-favorite" id="favorite-current" type="button" data-icon="heart" aria-label="В избранное" disabled></button>
         </div>
-        <div class="source-details"><p id="current-status" role="status">Просмотр не подтверждён</p><p id="current-programme">Эфир: не проверен</p><p id="current-description"></p><p id="current-credit"></p><div class="source-actions"><a class="source" id="source" target="_blank" rel="noopener noreferrer" hidden>Открыть официальный сайт ↗</a><button class="more" id="stop-player" type="button" hidden>Закрыть плеер</button><a class="source" id="schedule-link" target="_blank" rel="noopener noreferrer" hidden>Расписание у вещателя ↗</a></div></div>
+        <div class="source-details"><p id="current-status" role="status">Просмотр не подтверждён</p><p id="current-programme">Эфир: не проверен</p><p id="current-description"></p><p id="current-credit"></p><div class="source-actions"><button type="button" class="source" id="source" hidden>Открыть официальный сайт ↗</button><button class="more" id="stop-player" type="button" hidden>Закрыть плеер</button><a class="source" id="schedule-link" target="_blank" rel="noopener noreferrer" hidden>Расписание у вещателя ↗</a></div></div>
       </div>
 
       <aside class="on-air">
@@ -173,7 +173,7 @@
         <div><h2 id="library-title">Телеканалы из Эфира</h2><p id="library-subtitle">8 012 исходных названий · метаданные, не проверены эфиры</p></div>
         <a id="browse" class="browse" href="#channels">Все каналы <span data-icon="arrow"></span></a>
       </div>
-      <div class="source-tabs" aria-label="Каталог"><button class="category" data-view="channels">Эфир · 8 012</button><button class="category" data-view="main">Проверенные · 94</button><button class="category" data-view="world">Мировой справочник · 23 718</button><label class="category embed-filter"><input type="checkbox" id="only-embedded"> Только внутри ETV · <span id="embed-count">2</span></label></div>
+      <div class="source-tabs" aria-label="Каталог"><button class="category" data-view="channels">Эфир · 8 012</button><button class="category" data-view="main">Проверенные · 96</button><button class="category" data-view="world">Мировой справочник · 23 718</button><label class="category embed-filter"><input type="checkbox" id="only-embedded"> Только внутри ETV · <span id="embed-count">4</span></label></div>
       <div class="filters" role="group" aria-label="Категории телеканалов и страны">
         <div id="categories" class="categories"></div>
         <button id="country-filter" class="country-filter" aria-haspopup="dialog" type="button" disabled><span data-icon="globe"></span><span id="country-filter-label">Все страны</span></button>
