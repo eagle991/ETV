@@ -78,7 +78,8 @@ window.ETV_CHANNELS = [
 ["friday", "Пятница", "RU", "", "ru", "Развлечения", "Официальная страница эфира Пятницы.", "https://friday.ru/live", "География и сигнал не проверены", 3],
 ["tnt", "ТНТ", "RU", "", "ru", "Развлечения", "Официальная страница прямого эфира.", "https://tnt-online.ru/live", "География и сигнал не проверены", 0],
 ["muztv", "МУЗ-ТВ", "RU", "", "ru", "Музыка", "Официальная страница вещателя.", "https://muz-tv.ru/online/", "География и сигнал не проверены", 2],
-["spas", "СПАС", "RU", "", "ru", "Религия", "Официальный раздел эфира.", "https://spastv.ru/efir/", "География и сигнал не проверены", 4]
+["spas", "СПАС", "RU", "", "ru", "Религия", "Официальный раздел эфира.", "https://spastv.ru/efir/", "География и сигнал не проверены", 4],
+['otr','ОТР','RU','','ru','Общие','Общественное телевидение России.','https://otr-online.ru/online','Вещатель публикует круглосуточную страницу эфира. Встраивание не подтверждено.',2]
 ].map(([id,name,country,region,language,category,description,url,availability,palette])=>({id,name,country,region,language,category,description,url,availability,palette,verified:'2026-12-30',mode:'official-link',sourceType:'broadcaster-page',captionLanguages:id==='thai-pbs-en'?['en']:[]}));
 
 /* Explicit official public embed sources, no raw streaming manifests. */
@@ -99,3 +100,5 @@ window.ETV_CHANNELS.forEach(c=>{c.kind=ETV_PORTALS.has(c.id)?'portal':ETV_WEB_ON
 window.ETV_CHANNELS.forEach(c=>{c.broadcaster=c.name;if(c.id==='nasa-iss')c.broadcaster='NASA / International Space Station';if(['dail-live','seanad-live'].includes(c.id))c.broadcaster='Houses of the Oireachtas Service / HEAnet';if(c.id==='espn-plus'){c.broadcaster='ESPN';c.kind='web';c.fee='paid';c.feeSource='https://support.espn.com/hc/en-us/articles/40477426411284-How-do-I-watch-ESPN-content-in-the-ESPN-App'}if(c.id==='matchpremier'){c.fee='paid';c.feeSource='https://matchpremier.ru/faq';c.russiaAvailability='official-russia'}});
 
 window.ETV_CHANNELS.forEach(c=>{if(c.id==='nasa-iss')c.availability='Ранее опубликованный встроенный проигрыватель недоступен по сообщению провайдера; актуальный эфир ищите на официальном сайте NASA.';});
+
+window.ETV_CHANNELS.forEach(c=>{if(c.id==='otr'){c.verified='2026-12-31';c.broadcaster='АНО «Общественное телевидение России»';c.age={value:'unknown',label:'Сайт вещателя 16+; маркировка передачи может отличаться',source:'https://otr-online.ru/o-telekanale/kak-i-gde-smotret/'};}});
