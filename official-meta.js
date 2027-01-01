@@ -5,3 +5,5 @@ window.ETV_ALIASES={"mir24":["МИР","МИР 24"],"friday":["Пятница!"],
 
 // Provider's public metadata explicitly disallows embedding this live channel.
 window.ETV_EMBED_DENIALS={"ntv-ru":{"source":"https://rutube.ru/video/c37cd74192c6bc3d6cd6077c0c4fd686.xml","checked":"2026-12-31"},"first-ru":{"source":"https://rutube.ru/video/c58f502c7bb34a8fcdd976b221fca292.xml","checked":"2026-12-31"}};
+
+Object.assign(window.ETV_CHECKS,{"moskva-doverie":"official-text","surgut24":"official-text","tv360-news":"official-text","ekaterinburg4":"official-text","rgvk-dagestan":"official-text","otv-prim":"official-text","samara-gis":"official-text","tri-angela":"official-text","afontovo":"official-text","m24":"official-text"});
