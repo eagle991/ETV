@@ -441,3 +441,8 @@ button.views-item{width:100%;text-align:left;background:transparent;cursor:point
 
 /* Desktop: reserve only the picker width, so every navigation label remains visible. */
 @media(min-width:1421px){.navigation{grid-column:1/-1;margin-right:206px}.intro p{max-width:none}}
+
+/* Phone installation: prominent text action, preserving Efir navigation and TV option. */
+.header #install{min-height:44px}.install-link-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.install-link-actions a{overflow-wrap:anywhere;max-width:100%;color:var(--lime)}.install-link-actions .more{min-height:44px}.install-guide #install-here{margin:8px 0;min-height:44px}.install-guide #install-state{color:var(--text)}
+@media(max-width:530px){.header #install{max-width:125px;white-space:normal;line-height:1.15;padding-inline:8px;font-size:12px}.header #my-country{min-height:44px}.header-actions{align-items:center}}
+@media(max-width:350px){.header #install{max-width:112px;font-size:11px}.header-actions{gap:4px}}
