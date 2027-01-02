@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "release": "efir13-r2-visual-candidate",
-  "releaseId": "5a436e2b413dab8a0fec6cfe0180f3a6edea27b9dc5c79ac3df3a76b5800e293",
-  "baseCommit": "a0110ad4b86ac2ac273fb14dabcd73f1b3c322ae",
+  "release": "efir14-phone-install-candidate",
+  "releaseId": "05024a83c4245169da6bc6d2973e5a0b0c9de4a87a55be86c472f70df80839a7",
+  "baseCommit": "5dc1ef7e34c5df725c18266b49ec3e504bf67889",
   "files": {
     "README.md": "f894be4bf33ea34821f208a031244ea7b80bab046f983b91ddbb0c297ac9256d",
-    "app.js": "25567156793da2edd45995fb62632e9e0b46a8bd9f3787aaa53639df106f47c5",
+    "app.js": "51e0fc90cfeb0dd0a3e5ecff1df4946f3372c9a5b2ddc23ca996d6108a4533a7",
     "assets/channel-icons/matchtv.png": "ab641b7d4643a3d1f160893ac0d08ee87e4624e723de0aaa410ed48c327a29b4",
     "assets/icon-192.png": "b66f3024d7dfae9ccddfe20e4bbc8304eea732f55f1a90992eb0957f07fb2a9a",
     "assets/icon-512.png": "fb17c9b732495943e28905c80747efe101cf1e47de0a81229fc83677bae05c35",
@@ -28,12 +28,12 @@
     "fonts.css": "f36ad82189735ac68c33a5e3ca754895ea9511a075b013b50e33377104a0898f",
     "guide-status.json": "50d707c02f1c79a554e329e962deeb59b9a027c87dd486f730ad918c9d9d1050",
     "guide.js": "ca366b716f4db6d687d9de3ab4fa3328f045a94d368812e1e584e49dd31df291",
-    "index.html": "6ae97c045bd427909b883b8184b49a1d77918c540b9f5e516106f9d9e81bceb3",
+    "index.html": "675cc49f8ce54ece914dbb26f347f95b8f80049f31824b529fa9fe2620f7b4d9",
     "manifest.webmanifest": "4b164a7efea4344bf2c22760674979be785073cbe82d02e32770c63e6c073aa0",
     "official-meta.js": "f202a8127a06fbeae2bdeb1f6e337aa8e2301305c3778257b4a5a28e5b86cf6e",
     "prefs.js": "759ca0302c0f127077b58a20ebf1e2f3423b8c679565d8b7005065f61cca6a02",
-    "style.css": "c1bfaf480f18562fcaf1cbaf0c92489f183db98a7f5fccb12bb52b0ef6e8b9cd",
-    "sw.js": "620c53bb4d34fc03ae4fdd454dbc6f5818985b523a093faa03738acb433e6939"
+    "style.css": "40f6270b697e8cda5b476bc1a812ebaaa4bd140477af0853450e1fdd79bc2212",
+    "sw.js": "40da4c163173c7c703df0387e7395e43ac410549aa1e96857800d7ef0940ec5b"
   },
   "publication": "Candidate only; no publication or reviewer approval; unchanged official source metadata and playback limitations."
 }

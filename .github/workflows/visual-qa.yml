@@ -1,0 +1,35 @@
+name: ETV Efir14 phone install QA (non-deploying)
+on:
+  push:
+    branches:
+      - qa/etv-efir14-install
+permissions:
+  contents: read
+jobs:
+  visual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Confirm exact candidate and prepare baseline
+        shell: bash
+        run: |
+          test "$(sha256sum owner-release.json | cut -d' ' -f1)" = "ee7264db617ee889f1b1019b07048e6a86c4780f97638111f424b0903c40b054"
+          mkdir -p "$RUNNER_TEMP/etv-base"
+          git archive 5dc1ef7e34c5df725c18266b49ec3e504bf67889 | tar -xf - -C "$RUNNER_TEMP/etv-base"
+          for f in channels.js official-meta.js curation-data.js prefs.js manifest.webmanifest; do cmp "$RUNNER_TEMP/etv-base/$f" "$f"; done
+      - name: Use standard runner browser and Playwright library
+        shell: bash
+        run: |
+          CHROME="$(command -v google-chrome || command -v chromium || true)"
+          test -n "$CHROME"
+          "$CHROME" --version
+          echo "QA_CHROME=$CHROME" >> "$GITHUB_ENV"
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --prefix "$RUNNER_TEMP/etv-qa-deps" --no-package-lock --ignore-scripts playwright@1.62.1
+          echo "NODE_PATH=$RUNNER_TEMP/etv-qa-deps/node_modules" >> "$GITHUB_ENV"
+      - name: Actual synthetic browser regression and screenshots
+        shell: bash
+        run: node qa/visual.cjs "$RUNNER_TEMP/etv-base" "$GITHUB_WORKSPACE"

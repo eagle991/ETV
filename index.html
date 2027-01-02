@@ -9,7 +9,7 @@
   <link rel="icon" href="assets/icon-192.png">
   <link rel="apple-touch-icon" href="assets/icon-192.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="style.css?v=efir13r2">
+  <link rel="stylesheet" href="style.css?v=efir14">
   <script defer src="countries.js"></script>
   <script defer src="channels.js?v=efir12"></script>
   <script defer src="official-meta.js?v=efir12"></script>
@@ -17,7 +17,7 @@
   <script defer src="curation.js?v=efir12"></script>
   <script defer src="guide.js?v=efir12"></script>
   <script defer src="prefs.js?v=efir12"></script>
-  <script defer src="app.js?v=efir12"></script>
+  <script defer src="app.js?v=efir14"></script>
   <title>ETV — ТВ онлайн</title>
 </head>
 <body>
@@ -53,8 +53,8 @@
       </select>
       <div class="header-actions"><button class="install-button" id="my-country" type="button" aria-haspopup="dialog"><span data-icon="globe"></span><span id="my-country-label">Моя страна</span></button>
         <button class="install-button tv-download-link" id="tv-install" type="button"><span data-icon="screen"></span>Установка на ТВ</button>
-        <button id="install" class="install-button" type="button" aria-label="Установить приложение «ETV»" aria-haspopup="dialog">
-          <span data-icon="download"></span>Установить
+        <button id="install" class="install-button" type="button" aria-label="Установить ETV на телефон" aria-haspopup="dialog" aria-controls="install-guide">
+          <span data-icon="download" aria-hidden="true"></span><span id="install-label">Установить на телефон</span>
         </button>
       </div>
     </div>
@@ -62,8 +62,10 @@
 
   <dialog id="install-guide" class="install-guide" aria-labelledby="install-title">
     <form method="dialog">
-      <h2 id="install-title">Установить «ETV»</h2>
-      <p>Добавьте приложение на главный экран телефона.</p>
+      <h2 id="install-title">Установка ETV на телефон</h2>
+      <p id="install-state" role="status" aria-live="polite">Добавьте веб-приложение на главный экран телефона, если браузер поддерживает эту функцию.</p>
+      <button id="install-here" class="install-button" type="button" hidden>Установить на этом устройстве</button>
+      <p>APK не требуется. Установка не гарантирует доступность трансляций или просмотр без интернета.</p>
       <div id="install-ios" class="install-instructions">
         <h3>iPhone и iPad</h3>
         <ol>
@@ -74,10 +76,11 @@
       <div id="install-android" class="install-instructions">
         <h3>Android</h3>
         <ol>
-          <li>Откройте «ETV» в Chrome и нажмите ⋮.</li>
-          <li>Выберите «Добавить на главный экран» или «Установить приложение» и подтвердите.</li>
+          <li>Откройте «ETV» в Chrome или Edge и нажмите ⋮.</li>
+          <li>Выберите «Добавить на главный экран» или «Установить приложение», если доступно, и подтвердите.</li>
         </ol>
       </div>
+      <div class="install-instructions"><h3>С компьютера</h3><p>Откройте этот адрес на телефоне. Избранное и история в разных браузерах могут отличаться.</p><div class="install-link-actions"><button id="install-copy" class="more" type="button">Скопировать адрес</button><a id="install-link" href="./">Открыть ETV</a></div><p id="install-copy-state" role="status" aria-live="polite"></p></div>
       <div class="install-instructions"><h3>Телевизоры</h3><p>Откройте адрес ETV в браузере телевизора. Совместимость встроенного официального плеера зависит от модели. Старые APK/IPK не входят в новую версию.</p></div>
       <button class="install-button" type="submit" autofocus>Понятно</button>
     </form>
