@@ -17,7 +17,7 @@ jobs:
       - name: Confirm exact candidate and prepare baseline
         shell: bash
         run: |
-          test "$(sha256sum owner-release.json | cut -d' ' -f1)" = "ee7264db617ee889f1b1019b07048e6a86c4780f97638111f424b0903c40b054"
+          test "$(sha256sum owner-release.json | cut -d' ' -f1)" = "39f636a2cd3806415ebeefcea9459c965e16cfc2bf053765ff6cc68d09db4dcf"
           mkdir -p "$RUNNER_TEMP/etv-base"
           git archive 5dc1ef7e34c5df725c18266b49ec3e504bf67889 | tar -xf - -C "$RUNNER_TEMP/etv-base"
           for f in channels.js official-meta.js curation-data.js prefs.js manifest.webmanifest; do cmp "$RUNNER_TEMP/etv-base/$f" "$f"; done
