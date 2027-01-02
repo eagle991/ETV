@@ -1,9 +1,8 @@
 {
   "schema": 1,
-  "release": "efir12",
-  "releaseId": "454409088603a64f01b23de9b7a1f3d9f7708762dd24cbfcb47b0eb3bedce78f",
-  "baseCommit": "399053d800d91e4510c568b7452c70e9b5e1518c",
-  "generatedAt": "2027-01-02T08:07:47.313Z",
+  "release": "efir13-visual-candidate",
+  "releaseId": "c521f64945aad68f74ae770ad59a94a3fb2711828fa80e8c4cc2ef214f637c3a",
+  "baseCommit": "a0110ad4b86ac2ac273fb14dabcd73f1b3c322ae",
   "files": {
     "README.md": "f894be4bf33ea34821f208a031244ea7b80bab046f983b91ddbb0c297ac9256d",
     "app.js": "25567156793da2edd45995fb62632e9e0b46a8bd9f3787aaa53639df106f47c5",
@@ -29,12 +28,12 @@
     "fonts.css": "f36ad82189735ac68c33a5e3ca754895ea9511a075b013b50e33377104a0898f",
     "guide-status.json": "50d707c02f1c79a554e329e962deeb59b9a027c87dd486f730ad918c9d9d1050",
     "guide.js": "ca366b716f4db6d687d9de3ab4fa3328f045a94d368812e1e584e49dd31df291",
-    "index.html": "33178fae1ad9534ecc42469139b57f6c218687b4fa21b81fdab693ba8e983bb3",
+    "index.html": "99a21f87d2d2b8c02f0465cedf8ca1bfae7e0cb01b01911ab7ebed9ed8d7c07f",
     "manifest.webmanifest": "4b164a7efea4344bf2c22760674979be785073cbe82d02e32770c63e6c073aa0",
     "official-meta.js": "f202a8127a06fbeae2bdeb1f6e337aa8e2301305c3778257b4a5a28e5b86cf6e",
     "prefs.js": "759ca0302c0f127077b58a20ebf1e2f3423b8c679565d8b7005065f61cca6a02",
-    "style.css": "26407f2029c980e671077c032c2491bfde2d09a1394f6fcfef9f66ac48279d7e",
-    "sw.js": "5b54bd347f16d155663532eb834720db8911e9a025a010b70095e7f915dc95ad"
+    "style.css": "41ee8354b2c10b0728857f1d40cc7194919ac86d0d09239ddf98206b16e1103b",
+    "sw.js": "00a8c05cc3e412e72344b89a8697aa9847ccc172309dea1246ebd15f85351be3"
   },
-  "publication": "Reviewed release; official source metadata only; no playback assertion."
+  "publication": "Candidate only; no publication or reviewer approval; unchanged official source metadata and playback limitations."
 }
