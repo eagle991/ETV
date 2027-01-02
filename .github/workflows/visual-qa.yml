@@ -17,7 +17,7 @@ jobs:
       - name: Confirm exact candidate and prepare baseline
         shell: bash
         run: |
-          test "$(sha256sum owner-release.json | cut -d' ' -f1)" = "be5554b6b6b7dfc89624844c8b321647aa2b426ab503bf291d0731a6f7e5d5bc"
+          test "$(sha256sum owner-release.json | cut -d' ' -f1)" = "a91449896e404f187455bac712d55c1f2f7d54ebd80363612a002479e993a936"
           mkdir -p "$RUNNER_TEMP/etv-base"
           git archive a0110ad4b86ac2ac273fb14dabcd73f1b3c322ae | tar -xf - -C "$RUNNER_TEMP/etv-base"
           cmp "$RUNNER_TEMP/etv-base/app.js" app.js

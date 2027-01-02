@@ -438,3 +438,6 @@ button.views-item{width:100%;text-align:left;background:transparent;cursor:point
   .channel-select .logo { width:32px; height:32px; }
   .source-tabs { padding-bottom:4px; scrollbar-width:thin; }
 }
+
+/* Desktop: reserve only the picker width, so every navigation label remains visible. */
+@media(min-width:1421px){.navigation{grid-column:1/-1;margin-right:206px}.intro p{max-width:none}}
